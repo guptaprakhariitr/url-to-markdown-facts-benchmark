@@ -1,0 +1,774 @@
+{
+ "date": "2026-12-25T17:56:26+00:00",
+ "place": "one home connection in India",
+ "rows": [
+  {
+   "reader": "citrel",
+   "page": "docs-python",
+   "pass": true,
+   "why": "",
+   "seconds": 2.21,
+   "chars": 5058
+  },
+  {
+   "reader": "citrel",
+   "page": "docs-mdn",
+   "pass": true,
+   "why": "",
+   "seconds": 8.98,
+   "chars": 1380
+  },
+  {
+   "reader": "citrel",
+   "page": "docs-code",
+   "pass": true,
+   "why": "",
+   "seconds": 1.31,
+   "chars": 13784
+  },
+  {
+   "reader": "citrel",
+   "page": "docs-go",
+   "pass": true,
+   "why": "",
+   "seconds": 0.94,
+   "chars": 6520
+  },
+  {
+   "reader": "citrel",
+   "page": "wiki-article",
+   "pass": true,
+   "why": "",
+   "seconds": 2.63,
+   "chars": 42455
+  },
+  {
+   "reader": "citrel",
+   "page": "wiki-table",
+   "pass": true,
+   "why": "",
+   "seconds": 3.73,
+   "chars": 99970
+  },
+  {
+   "reader": "citrel",
+   "page": "html-table",
+   "pass": true,
+   "why": "",
+   "seconds": 1.18,
+   "chars": 4173
+  },
+  {
+   "reader": "citrel",
+   "page": "essay",
+   "pass": true,
+   "why": "",
+   "seconds": 1.04,
+   "chars": 67452
+  },
+  {
+   "reader": "citrel",
+   "page": "rfc-html",
+   "pass": true,
+   "why": "",
+   "seconds": 5.08,
+   "chars": 99831
+  },
+  {
+   "reader": "citrel",
+   "page": "rfc-text",
+   "pass": true,
+   "why": "",
+   "seconds": 0.75,
+   "chars": 4714
+  },
+  {
+   "reader": "citrel",
+   "page": "js-quotes",
+   "pass": true,
+   "why": "",
+   "seconds": 1.83,
+   "chars": 1100
+  },
+  {
+   "reader": "citrel",
+   "page": "js-delayed",
+   "pass": false,
+   "why": "empty_page",
+   "seconds": 4.59,
+   "chars": 0
+  },
+  {
+   "reader": "citrel",
+   "page": "js-spa",
+   "pass": true,
+   "why": "",
+   "seconds": 1.76,
+   "chars": 2725
+  },
+  {
+   "reader": "citrel",
+   "page": "github-readme",
+   "pass": true,
+   "why": "",
+   "seconds": 2.24,
+   "chars": 10722
+  },
+  {
+   "reader": "citrel",
+   "page": "github-issue",
+   "pass": true,
+   "why": "",
+   "seconds": 4.71,
+   "chars": 9209
+  },
+  {
+   "reader": "citrel",
+   "page": "npm",
+   "pass": true,
+   "why": "",
+   "seconds": 1.15,
+   "chars": 11038
+  },
+  {
+   "reader": "citrel",
+   "page": "stackoverflow",
+   "pass": true,
+   "why": "",
+   "seconds": 1.01,
+   "chars": 41141
+  },
+  {
+   "reader": "citrel",
+   "page": "paper-pdf",
+   "pass": true,
+   "why": "",
+   "seconds": 1.26,
+   "chars": 21362
+  },
+  {
+   "reader": "citrel",
+   "page": "gov-pdf",
+   "pass": true,
+   "why": "",
+   "seconds": 1.29,
+   "chars": 37777
+  },
+  {
+   "reader": "citrel",
+   "page": "nist-pdf",
+   "pass": true,
+   "why": "",
+   "seconds": 2.8,
+   "chars": 68810
+  },
+  {
+   "reader": "citrel",
+   "page": "pricing",
+   "pass": true,
+   "why": "",
+   "seconds": 3.5,
+   "chars": 25863
+  },
+  {
+   "reader": "citrel",
+   "page": "gov-page",
+   "pass": true,
+   "why": "",
+   "seconds": 0.71,
+   "chars": 788
+  },
+  {
+   "reader": "citrel",
+   "page": "feed",
+   "pass": true,
+   "why": "",
+   "seconds": 0.75,
+   "chars": 8742
+  },
+  {
+   "reader": "citrel",
+   "page": "missing",
+   "pass": true,
+   "why": "error reported",
+   "seconds": 0.64,
+   "chars": 0
+  },
+  {
+   "reader": "jina",
+   "page": "docs-python",
+   "pass": true,
+   "why": "",
+   "seconds": 0.47,
+   "chars": 3373
+  },
+  {
+   "reader": "jina",
+   "page": "docs-mdn",
+   "pass": true,
+   "why": "",
+   "seconds": 0.54,
+   "chars": 61015
+  },
+  {
+   "reader": "jina",
+   "page": "docs-code",
+   "pass": true,
+   "why": "",
+   "seconds": 0.52,
+   "chars": 16239
+  },
+  {
+   "reader": "jina",
+   "page": "docs-go",
+   "pass": true,
+   "why": "",
+   "seconds": 0.45,
+   "chars": 6734
+  },
+  {
+   "reader": "jina",
+   "page": "wiki-article",
+   "pass": true,
+   "why": "",
+   "seconds": 0.76,
+   "chars": 48636
+  },
+  {
+   "reader": "jina",
+   "page": "wiki-table",
+   "pass": false,
+   "why": "facts there, table shape lost",
+   "seconds": 0.79,
+   "chars": 54371
+  },
+  {
+   "reader": "jina",
+   "page": "html-table",
+   "pass": true,
+   "why": "",
+   "seconds": 0.67,
+   "chars": 60293
+  },
+  {
+   "reader": "jina",
+   "page": "essay",
+   "pass": true,
+   "why": "",
+   "seconds": 1.61,
+   "chars": 69643
+  },
+  {
+   "reader": "jina",
+   "page": "rfc-html",
+   "pass": true,
+   "why": "",
+   "seconds": 1.33,
+   "chars": 449105
+  },
+  {
+   "reader": "jina",
+   "page": "rfc-text",
+   "pass": true,
+   "why": "",
+   "seconds": 0.66,
+   "chars": 4097
+  },
+  {
+   "reader": "jina",
+   "page": "js-quotes",
+   "pass": false,
+   "why": "missing: Albert Einstein, process of our thinking",
+   "seconds": 0.6,
+   "chars": 258
+  },
+  {
+   "reader": "jina",
+   "page": "js-delayed",
+   "pass": false,
+   "why": "missing: Albert Einstein",
+   "seconds": 0.66,
+   "chars": 266
+  },
+  {
+   "reader": "jina",
+   "page": "js-spa",
+   "pass": true,
+   "why": "",
+   "seconds": 0.53,
+   "chars": 14692
+  },
+  {
+   "reader": "jina",
+   "page": "github-readme",
+   "pass": true,
+   "why": "",
+   "seconds": 0.5,
+   "chars": 12118
+  },
+  {
+   "reader": "jina",
+   "page": "github-issue",
+   "pass": false,
+   "why": "missing: tracking issue",
+   "seconds": 0.57,
+   "chars": 65726
+  },
+  {
+   "reader": "jina",
+   "page": "npm",
+   "pass": false,
+   "why": "http_403",
+   "seconds": 0.53,
+   "chars": 0
+  },
+  {
+   "reader": "jina",
+   "page": "stackoverflow",
+   "pass": false,
+   "why": "http_403",
+   "seconds": 4.85,
+   "chars": 0
+  },
+  {
+   "reader": "jina",
+   "page": "paper-pdf",
+   "pass": true,
+   "why": "",
+   "seconds": 2.29,
+   "chars": 21456
+  },
+  {
+   "reader": "jina",
+   "page": "gov-pdf",
+   "pass": true,
+   "why": "",
+   "seconds": 0.52,
+   "chars": 38348
+  },
+  {
+   "reader": "jina",
+   "page": "nist-pdf",
+   "pass": true,
+   "why": "",
+   "seconds": 0.51,
+   "chars": 69399
+  },
+  {
+   "reader": "jina",
+   "page": "pricing",
+   "pass": true,
+   "why": "",
+   "seconds": 0.58,
+   "chars": 26134
+  },
+  {
+   "reader": "jina",
+   "page": "gov-page",
+   "pass": true,
+   "why": "",
+   "seconds": 0.46,
+   "chars": 7336
+  },
+  {
+   "reader": "jina",
+   "page": "feed",
+   "pass": true,
+   "why": "",
+   "seconds": 5.61,
+   "chars": 23375
+  },
+  {
+   "reader": "jina",
+   "page": "missing",
+   "pass": true,
+   "why": "error reported",
+   "seconds": 0.35,
+   "chars": 0
+  },
+  {
+   "reader": "trafilatura",
+   "page": "docs-python",
+   "pass": true,
+   "why": "",
+   "seconds": 0.84,
+   "chars": 3121
+  },
+  {
+   "reader": "trafilatura",
+   "page": "docs-mdn",
+   "pass": true,
+   "why": "",
+   "seconds": 0.13,
+   "chars": 1128
+  },
+  {
+   "reader": "trafilatura",
+   "page": "docs-code",
+   "pass": true,
+   "why": "",
+   "seconds": 0.21,
+   "chars": 13546
+  },
+  {
+   "reader": "trafilatura",
+   "page": "docs-go",
+   "pass": true,
+   "why": "",
+   "seconds": 0.88,
+   "chars": 6120
+  },
+  {
+   "reader": "trafilatura",
+   "page": "wiki-article",
+   "pass": true,
+   "why": "",
+   "seconds": 0.34,
+   "chars": 40192
+  },
+  {
+   "reader": "trafilatura",
+   "page": "wiki-table",
+   "pass": true,
+   "why": "",
+   "seconds": 0.35,
+   "chars": 102727
+  },
+  {
+   "reader": "trafilatura",
+   "page": "html-table",
+   "pass": false,
+   "why": "no_answer",
+   "seconds": 0.03,
+   "chars": 0
+  },
+  {
+   "reader": "trafilatura",
+   "page": "essay",
+   "pass": true,
+   "why": "",
+   "seconds": 1.04,
+   "chars": 67242
+  },
+  {
+   "reader": "trafilatura",
+   "page": "rfc-html",
+   "pass": false,
+   "why": "missing: HTTP Semantics, 418 (Unused)",
+   "seconds": 0.85,
+   "chars": 7055
+  },
+  {
+   "reader": "trafilatura",
+   "page": "rfc-text",
+   "pass": false,
+   "why": "no_text",
+   "seconds": 0.31,
+   "chars": 0
+  },
+  {
+   "reader": "trafilatura",
+   "page": "js-quotes",
+   "pass": false,
+   "why": "missing: Albert Einstein, process of our thinking",
+   "seconds": 0.82,
+   "chars": 29
+  },
+  {
+   "reader": "trafilatura",
+   "page": "js-delayed",
+   "pass": false,
+   "why": "missing: Albert Einstein",
+   "seconds": 0.27,
+   "chars": 29
+  },
+  {
+   "reader": "trafilatura",
+   "page": "js-spa",
+   "pass": false,
+   "why": "missing: web framework",
+   "seconds": 0.12,
+   "chars": 4993
+  },
+  {
+   "reader": "trafilatura",
+   "page": "github-readme",
+   "pass": true,
+   "why": "",
+   "seconds": 0.2,
+   "chars": 7652
+  },
+  {
+   "reader": "trafilatura",
+   "page": "github-issue",
+   "pass": true,
+   "why": "",
+   "seconds": 0.49,
+   "chars": 72627
+  },
+  {
+   "reader": "trafilatura",
+   "page": "npm",
+   "pass": false,
+   "why": "no_answer",
+   "seconds": 0.07,
+   "chars": 0
+  },
+  {
+   "reader": "trafilatura",
+   "page": "stackoverflow",
+   "pass": false,
+   "why": "no_answer",
+   "seconds": 0.11,
+   "chars": 0
+  },
+  {
+   "reader": "trafilatura",
+   "page": "paper-pdf",
+   "pass": false,
+   "why": "no_text",
+   "seconds": 1.22,
+   "chars": 0
+  },
+  {
+   "reader": "trafilatura",
+   "page": "gov-pdf",
+   "pass": false,
+   "why": "no_text",
+   "seconds": 1.88,
+   "chars": 0
+  },
+  {
+   "reader": "trafilatura",
+   "page": "nist-pdf",
+   "pass": false,
+   "why": "no_text",
+   "seconds": 0.7,
+   "chars": 0
+  },
+  {
+   "reader": "trafilatura",
+   "page": "pricing",
+   "pass": true,
+   "why": "",
+   "seconds": 0.12,
+   "chars": 21573
+  },
+  {
+   "reader": "trafilatura",
+   "page": "gov-page",
+   "pass": true,
+   "why": "",
+   "seconds": 0.83,
+   "chars": 849
+  },
+  {
+   "reader": "trafilatura",
+   "page": "feed",
+   "pass": false,
+   "why": "no_text",
+   "seconds": 1.3,
+   "chars": 0
+  },
+  {
+   "reader": "trafilatura",
+   "page": "missing",
+   "pass": true,
+   "why": "error reported",
+   "seconds": 0.92,
+   "chars": 0
+  },
+  {
+   "reader": "markitdown",
+   "page": "docs-python",
+   "pass": true,
+   "why": "",
+   "seconds": 0.27,
+   "chars": 6644
+  },
+  {
+   "reader": "markitdown",
+   "page": "docs-mdn",
+   "pass": true,
+   "why": "",
+   "seconds": 0.7,
+   "chars": 44967
+  },
+  {
+   "reader": "markitdown",
+   "page": "docs-code",
+   "pass": true,
+   "why": "",
+   "seconds": 0.19,
+   "chars": 29579
+  },
+  {
+   "reader": "markitdown",
+   "page": "docs-go",
+   "pass": true,
+   "why": "",
+   "seconds": 0.89,
+   "chars": 11590
+  },
+  {
+   "reader": "markitdown",
+   "page": "wiki-article",
+   "pass": false,
+   "why": "HTTPError: 403 Client Error: Forbidden for url: https://en.wikipedia.or",
+   "seconds": 0.18,
+   "chars": 0
+  },
+  {
+   "reader": "markitdown",
+   "page": "wiki-table",
+   "pass": false,
+   "why": "HTTPError: 403 Client Error: Forbidden for url: https://en.wikipedia.or",
+   "seconds": 0.15,
+   "chars": 0
+  },
+  {
+   "reader": "markitdown",
+   "page": "html-table",
+   "pass": false,
+   "why": "HTTPError: 403 Client Error: Forbidden for url: https://www.w3schools.c",
+   "seconds": 0.11,
+   "chars": 0
+  },
+  {
+   "reader": "markitdown",
+   "page": "essay",
+   "pass": true,
+   "why": "",
+   "seconds": 1.08,
+   "chars": 67770
+  },
+  {
+   "reader": "markitdown",
+   "page": "rfc-html",
+   "pass": true,
+   "why": "",
+   "seconds": 0.9,
+   "chars": 585357
+  },
+  {
+   "reader": "markitdown",
+   "page": "rfc-text",
+   "pass": true,
+   "why": "",
+   "seconds": 0.34,
+   "chars": 4658
+  },
+  {
+   "reader": "markitdown",
+   "page": "js-quotes",
+   "pass": false,
+   "why": "missing: Albert Einstein, process of our thinking",
+   "seconds": 0.85,
+   "chars": 172
+  },
+  {
+   "reader": "markitdown",
+   "page": "js-delayed",
+   "pass": false,
+   "why": "missing: Albert Einstein",
+   "seconds": 0.81,
+   "chars": 180
+  },
+  {
+   "reader": "markitdown",
+   "page": "js-spa",
+   "pass": true,
+   "why": "",
+   "seconds": 0.13,
+   "chars": 12184
+  },
+  {
+   "reader": "markitdown",
+   "page": "github-readme",
+   "pass": true,
+   "why": "",
+   "seconds": 0.19,
+   "chars": 21220
+  },
+  {
+   "reader": "markitdown",
+   "page": "github-issue",
+   "pass": true,
+   "why": "",
+   "seconds": 0.62,
+   "chars": 244610
+  },
+  {
+   "reader": "markitdown",
+   "page": "npm",
+   "pass": false,
+   "why": "HTTPError: 403 Client Error: Forbidden for url: https://www.npmjs.com/p",
+   "seconds": 0.05,
+   "chars": 0
+  },
+  {
+   "reader": "markitdown",
+   "page": "stackoverflow",
+   "pass": false,
+   "why": "HTTPError: 403 Client Error: Forbidden for url: https://stackoverflow.c",
+   "seconds": 0.04,
+   "chars": 0
+  },
+  {
+   "reader": "markitdown",
+   "page": "paper-pdf",
+   "pass": true,
+   "why": "",
+   "seconds": 1.73,
+   "chars": 22485
+  },
+  {
+   "reader": "markitdown",
+   "page": "gov-pdf",
+   "pass": true,
+   "why": "",
+   "seconds": 2.57,
+   "chars": 38061
+  },
+  {
+   "reader": "markitdown",
+   "page": "nist-pdf",
+   "pass": true,
+   "why": "",
+   "seconds": 2.02,
+   "chars": 70018
+  },
+  {
+   "reader": "markitdown",
+   "page": "pricing",
+   "pass": true,
+   "why": "",
+   "seconds": 0.13,
+   "chars": 36873
+  },
+  {
+   "reader": "markitdown",
+   "page": "gov-page",
+   "pass": true,
+   "why": "",
+   "seconds": 0.07,
+   "chars": 5991
+  },
+  {
+   "reader": "markitdown",
+   "page": "feed",
+   "pass": true,
+   "why": "",
+   "seconds": 6.07,
+   "chars": 7715
+  },
+  {
+   "reader": "markitdown",
+   "page": "missing",
+   "pass": true,
+   "why": "error reported",
+   "seconds": 0.78,
+   "chars": 0
+  }
+ ]
+}
